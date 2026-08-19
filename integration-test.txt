@@ -1,0 +1,2 @@
+GitHub integration test OK.
+Denne fil er oprettet på en separat branch af ChatGPT via GitHub-connectoren.
